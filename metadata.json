@@ -1,0 +1,6 @@
+{
+  "name": "عصر السيادة",
+  "description": "لعبة استراتيجية حربية ثلاثية الأبعاد بالزمن الحقيقي في العصر الحديث، تشمل جمع الموارد وبناء القواعد والتطور عبر ثلاثة عصور وقيادة الجيوش ضد الذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

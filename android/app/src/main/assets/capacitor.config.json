@@ -1,0 +1,15 @@
+{
+	"appId": "com.asralsiyada.game",
+	"appName": "عصر السيادة",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "http",
+		"cleartext": true
+	},
+	"android": {
+		"backgroundColor": "#0d141f",
+		"allowMixedContent": true,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	}
+}
